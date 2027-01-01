@@ -4,15 +4,6 @@
   "package": "net.spudacious5705.farwatertweaks.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "CatagoryDespawnDistModifier",
-    "CoreProtect_Lootr_StackOverflowFix",
-    "CowMixin",
-    "Despawn",
-    "Elytra",
-    "MakeVillagersEvil",
-    "PersistenceAccesssor",
-    "PigMixin",
-    "SheepMixin"
   ],
   "client": [
   ],

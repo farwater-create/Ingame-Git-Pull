@@ -1,4 +1,4 @@
-package net.spudacious5705.farwatertweaks;
+package net.spudacious5705.kubepull;
 
 import java.io.BufferedReader;
 import java.io.File;

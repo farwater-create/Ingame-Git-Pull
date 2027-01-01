@@ -109,9 +109,6 @@ dependencies {
     // implementation "blank:coolmod-${mc_version}:${coolmod_version}"
 
     // Example mod dependency using a file as dependency
-    implementation files("run/mods/Jade-1.21.1-NeoForge-15.11.0.jar")
-    implementation files("run/mods/coreprotectneo-1.0.jar")
-    implementation files("run/mods/lootr-neoforge-1.21.1-1.11.37.122.jar")
 
     //for advanced weather mixin
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")

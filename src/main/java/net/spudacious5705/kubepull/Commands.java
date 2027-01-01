@@ -1,4 +1,4 @@
-package net.spudacious5705.farwatertweaks;
+package net.spudacious5705.kubepull;
 
 import com.mojang.brigadier.Command;
 import com.mojang.brigadier.context.CommandContext;
@@ -15,7 +15,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
 
-@EventBusSubscriber(modid = FarwaterTweaks.MODID)
+@EventBusSubscriber(modid = KubePull.MODID)
 public class Commands {
 
 
